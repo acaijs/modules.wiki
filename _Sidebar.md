@@ -3,6 +3,7 @@
 - [Contributing](contributing)
    - [git](contributing_git)
    - [Directory structure](contributing_directory)
+   - [Naming](contributing_naming)
 - [Modules](modules)
    - [Config](modules/config)
    - [interfaces](modules/interfaces)
