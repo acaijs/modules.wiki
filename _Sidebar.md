@@ -1,6 +1,8 @@
 - [Home](home)
 - [About](about)
 - [Contributing](contributing)
+   - [git](contributing_git)
+   - [Directory structure](contributing_directory)
 - [Modules](modules)
    - [Config](modules/config)
    - [interfaces](modules/interfaces)
