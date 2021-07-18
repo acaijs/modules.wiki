@@ -2,3 +2,4 @@ Contributing to a new workflow can be quite confusing, so here you can checkout 
 
 - [git](contributing_git)
 - [Directory structure](contributing_directory)
+- [Naming techniques](contributing_naming)
