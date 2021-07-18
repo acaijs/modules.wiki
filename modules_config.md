@@ -1,4 +1,4 @@
- [![Support](https://img.shields.io/badge/Patreon-Support-orange.svg?logo=Patreon&style=for-the-badge)](https://www.patreon.com/rafaelcorrea) ![https://www.npmjs.com/package/@acai/config](https://img.shields.io/npm/dm/@acai/config?color=%238033BC&style=for-the-badge) ![NPM](https://img.shields.io/npm/l/@acai/query?style=for-the-badge)
+![https://github.com/AcaiJS/modules](https://img.shields.io/badge/a%C3%A7a%C3%ADjs-module-%238033BC?style=for-the-badge) [![Support](https://img.shields.io/badge/Patreon-Support-orange.svg?logo=Patreon&style=for-the-badge)](https://www.patreon.com/rafaelcorrea) ![https://www.npmjs.com/package/@acai/config](https://img.shields.io/npm/dm/@acai/config?color=%238033BC&style=for-the-badge) ![NPM](https://img.shields.io/npm/l/@acai/query?style=for-the-badge)
 
 Açai config module is a small tool that helps you handle data inside of your application. It exports a global config by default, and an option to create a scoped config.
 
