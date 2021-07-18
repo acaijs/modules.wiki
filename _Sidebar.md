@@ -1,3 +1,4 @@
+- [Home](home)
 - [About](about)
 - [Contributing](contributing)
 - [Modules](modules)
