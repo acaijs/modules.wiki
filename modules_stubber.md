@@ -1,0 +1,3 @@
+![https://github.com/AcaiJS/modules](https://img.shields.io/badge/a%C3%A7a%C3%ADjs-module-%238033BC?style=for-the-badge) ![https://www.npmjs.com/package/@acai/stubber](https://img.shields.io/npm/v/@acai/stubber?color=%2392CB0D&style=for-the-badge) ![https://www.npmjs.com/package/@acai/stubber](https://img.shields.io/npm/dm/@acai/interfaces?color=%238033BC&style=for-the-badge) ![https://www.npmjs.com/package/@acai/stubber](https://img.shields.io/npm/l/@acai/interfaces.svg?style=for-the-badge)
+
+Stubber is a simple and configurable template engine, helping you create commonly used file templates known as stubs.
