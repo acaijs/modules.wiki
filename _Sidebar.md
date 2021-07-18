@@ -4,6 +4,8 @@
    - [git](contributing_git)
    - [Directory structure](contributing_directory)
    - [Naming](contributing_naming)
+   - [Spacing](contributing_spacing)
+   - [Comments](contributing_comments)
 - [Modules](modules)
    - [Config](modules/config)
    - [interfaces](modules/interfaces)
