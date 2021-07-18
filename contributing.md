@@ -4,6 +4,7 @@ Contributing to a new workflow can be quite confusing, so here you can checkout 
 - [Directory structure](contributing_directory)
 - [Naming techniques](contributing_naming)
 - [Spacing](contributing_spacing)
+- [Comments](contributing_comments)
 
 # Linting
 When working with our scripts, our linting should help you prevent most of the mistakes that would distance your code from what we expect it to be, so never forget to turn it on (if your text editor has support for it) or call the linter through command line to check for any errors.
