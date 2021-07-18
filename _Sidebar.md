@@ -6,7 +6,7 @@
    - [Naming](contributing_naming)
    - [Spacing](contributing_spacing)
    - [Comments](contributing_comments)
-- [Modules](modules)
+- Modules
    - [Config](modules/config)
    - [interfaces](modules/interfaces)
    - [Model](modules/model)
@@ -17,7 +17,7 @@
    - [Stubber](modules/stubber)
    - [Testing](modules/testing)
    - [Validator](modules/validator)
-- [Examples](examples)
+- Examples
    - [ORM](examples/orm)
    - [Custom server](examples/server)
    - [Resources](examples/resources)
