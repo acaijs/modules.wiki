@@ -18,6 +18,6 @@
    - [Testing](modules_testing)
    - [Validator](modules_validator)
 - Examples
-   - [ORM](examples/orm)
+   - [ORM](examples_orm)
    - [Custom server](examples/server)
    - [Resources](examples/resources)
