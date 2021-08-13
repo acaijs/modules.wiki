@@ -1,4 +1,4 @@
-<div align="center"><img src="https://docs-d5w44.ondigitalocean.app/assets/logo.0c850f36.svg" width="128"></div>
+<div align="center"><img src="https://github.com/AcaiJS/ref_documentation/blob/production/public/img/logo.svg" width="128"></div>
 
 # AçaíJS - Simply delicious
 
